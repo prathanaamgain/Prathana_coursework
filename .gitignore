@@ -1,0 +1,24 @@
+# Compiled executable files
+Lab1/hello
+Lab2/process_visibility
+Lab2/pid_exit
+Lab2/user_choice
+Lab3/fork_basic
+Lab3/memory_isolation
+Lab3/zombie
+Lab3/zombie_wait
+Lab4/thread_basic
+Lab4/thread_argument
+Lab4/race_condition
+Lab6/parking_lot
+Lab6/race_without_lock
+Lab6/race_with_mutex
+Lab7/deadlock
+Lab7/resource_ordering
+Lab8/fifo
+
+# Temporary editor files
+*.swp
+*.swo
+*~
+
